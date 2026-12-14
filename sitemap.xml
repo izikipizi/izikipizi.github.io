@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://izikipizi.github.io/</loc>
-    <lastmod>2026-12-14T18:33:22Z</lastmod>
+    <lastmod>2026-12-14T18:59:45Z</lastmod>
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/</loc>
@@ -57,6 +57,7 @@
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html</loc>
+    <lastmod>2026-12-14T18:47:31Z</lastmod>
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/templates/</loc>
@@ -103,5 +104,9 @@
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html</loc>
+  </url>
+  <url>
+    <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html</loc>
+    <lastmod>2026-12-14T18:53:51Z</lastmod>
   </url>
 </urlset>
