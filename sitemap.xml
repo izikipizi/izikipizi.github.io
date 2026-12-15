@@ -2,13 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://izikipizi.github.io/</loc>
-    <lastmod>2026-12-15T05:16:50Z</lastmod>
+    <lastmod>2026-12-15T06:11:45Z</lastmod>
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/</loc>
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html</loc>
+    <lastmod>2026-12-15T05:37:08Z</lastmod>
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html</loc>
@@ -95,12 +96,14 @@
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html</loc>
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html</loc>
+    <lastmod>2026-12-15T05:53:50Z</lastmod>
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html</loc>
@@ -112,5 +115,17 @@
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html</loc>
     <lastmod>2026-12-14T18:53:51Z</lastmod>
+  </url>
+  <url>
+    <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-calculators.html</loc>
+    <lastmod>2026-12-15T06:08:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/cennik-nizlo-rmm-pl.html</loc>
+    <lastmod>2026-12-14T06:14:05Z</lastmod>
+  </url>
+  <url>
+    <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-endpoint-exception-register.html</loc>
+    <lastmod>2026-12-15T05:47:23Z</lastmod>
   </url>
 </urlset>
