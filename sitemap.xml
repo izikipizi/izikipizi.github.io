@@ -2,19 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://izikipizi.github.io/</loc>
-    <lastmod>2026-12-15T06:11:45Z</lastmod>
+    <lastmod>2026-12-15T10:31:14Z</lastmod>
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/</loc>
-    <lastmod>2026-12-15T09:25:39Z</lastmod>
+    <lastmod>2026-12-15T10:10:56Z</lastmod>
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html</loc>
-    <lastmod>2026-12-15T06:36:47Z</lastmod>
+    <lastmod>2026-12-15T09:49:14Z</lastmod>
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html</loc>
-    <lastmod>2026-12-15T06:50:19Z</lastmod>
+    <lastmod>2026-12-15T10:05:21Z</lastmod>
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html</loc>
@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html</loc>
-    <lastmod>2026-12-15T08:30:38Z</lastmod>
+    <lastmod>2026-12-15T10:07:58Z</lastmod>
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html</loc>
@@ -151,5 +151,13 @@
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-endpoint-exception-register.html</loc>
     <lastmod>2026-12-15T05:47:23Z</lastmod>
+  </url>
+  <url>
+    <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html</loc>
+    <lastmod>2026-12-15T10:10:56Z</lastmod>
+  </url>
+  <url>
+    <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html</loc>
+    <lastmod>2026-12-15T10:14:08Z</lastmod>
   </url>
 </urlset>
