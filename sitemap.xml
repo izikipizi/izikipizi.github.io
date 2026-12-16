@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://izikipizi.github.io/</loc>
-    <lastmod>2026-12-16T01:33:52Z</lastmod>
+    <lastmod>2026-12-16T03:53:10Z</lastmod>
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/</loc>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</loc>
-    <lastmod>2026-12-15T21:10:18Z</lastmod>
+    <lastmod>2026-12-16T03:36:40Z</lastmod>
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html</loc>
@@ -126,7 +126,7 @@
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html</loc>
-    <lastmod>2026-12-15T20:19:40Z</lastmod>
+    <lastmod>2026-12-16T03:41:12Z</lastmod>
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html</loc>
@@ -171,5 +171,9 @@
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html</loc>
     <lastmod>2026-12-16T01:25:48Z</lastmod>
+  </url>
+  <url>
+    <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-qbr-agenda-client-report-checklist.html</loc>
+    <lastmod>2026-12-16T03:46:24Z</lastmod>
   </url>
 </urlset>
